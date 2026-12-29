@@ -1,0 +1,1 @@
+"""Loot command package."""

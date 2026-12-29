@@ -1,0 +1,21 @@
+[project]
+name = "loot-d-valve"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "David Spaberg", email = "130694614+spaberg@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "beautifulsoup4>=4.14.2",
+    "curl-cffi>=0.14.0",
+    "matplotlib>=3.11.2",
+]
+
+[project.scripts]
+loot = "loot_d_valve.loot:main"
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14.0"]
+build-backend = "uv_build"
